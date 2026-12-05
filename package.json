@@ -1,0 +1,6 @@
+{
+  "name": "vidrama-api",
+  "version": "1.0.0",
+  "description": "REST API scraper Vidrama.asia multi-provider untuk Vercel Serverless",
+  "engines": { "node": ">=18" }
+}
